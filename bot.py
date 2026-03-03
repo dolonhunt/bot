@@ -9,7 +9,6 @@ load_dotenv()
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID")
 FREE_CHANNEL_ID = os.getenv("FREE_CHANNEL_ID")
-VIP_GROUP_ID = os.getenv("VIP_GROUP_ID")
 
 # Start command
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
